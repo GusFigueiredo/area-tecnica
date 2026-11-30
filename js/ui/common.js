@@ -104,7 +104,7 @@
         const dot = t[0] === 'tecnico' && AT.coach && AT.coach.offers(s).length ? '<span class="tab-dot" title="Proposta de outro clube"></span>' : '';
         return '<a href="#' + t[0] + '" class="tab' + (app.view === t[0] ? ' active' : '') + '">' + t[1] + dot + '</a>';
       }).join('') + '</nav>' +
-      UI_EV_METER(app) +
+      UI_EV_METER(app) + (AT.ui.tutorial ? AT.ui.tutorial.helpButton() : '') +
       '<button class="club-chip" data-action="go-saves" title="Voltar à lista de carreiras">' + crest(c, 30) +
       '<span><strong>' + esc(c.name.toUpperCase()) + '</strong><span class="muted small">' + (s.coach ? esc(s.coach) + ' · ' : 'Carreira · ') + s.year + '</span></span></button>' +
       '</div></header>';
@@ -127,7 +127,7 @@
   function objectivesPanel(app) {
     const list = AT.career.objectives(app.state);
     const t = AT.career.positionOf(app.state);
-    return '<section class="card"><h2>Objetivos da temporada</h2><div class="eyebrow-sm">O QUE A DIRETORIA ESPERA DE VOCÊ</div>' +
+    return '<section class="card" data-tour="objetivos"><h2>Objetivos da temporada</h2><div class="eyebrow-sm">O QUE A DIRETORIA ESPERA DE VOCÊ</div>' +
       list.map(function (o) {
         return '<div class="objective"><div class="row-between"><div><div class="obj-title">' + esc(o.title) + '</div>' +
           '<div class="muted small">' + esc(o.detail) + ' · prioridade ' + esc(o.priority.toLowerCase()) + '</div></div>' +

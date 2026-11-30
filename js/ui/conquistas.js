@@ -46,7 +46,7 @@
   }
   // não mostra durante o replay da partida nem na disputa de pênaltis (seria spoiler do resultado)
   function busy() {
-    return !!document.getElementById('pk-modal') || !!(UI.screens.partida && UI.screens.partida.live && UI.screens.partida.live());
+    return !!document.getElementById('pk-modal') || !!document.getElementById('tour') || !!(UI.screens.partida && UI.screens.partida.live && UI.screens.partida.live());
   }
   function pump() {
     if (!app || !app.state) return;

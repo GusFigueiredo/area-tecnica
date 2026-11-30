@@ -40,7 +40,7 @@ js/core/                 regras do jogo, sem DOM (também rodam em Node)
 js/ui/                   telas (HTML em string + delegação de eventos)
   inicial.js             lista de carreiras e nova carreira
   inicio.js  elenco.js  escalacao.js  calendario.js  clube.js  partida.js  penaltis.js  tecnico.js
-  visuals.js (camisas, padrão dos uniformes, gráficos)  flags.js (bandeiras em SVG)  conquistas.js (notificação e seção de conquistas)  jogador.js (ficha do jogador)  festa.js (confete e números animados)
+  visuals.js (camisas, padrão dos uniformes, gráficos)  flags.js (bandeiras em SVG)  conquistas.js (notificação e seção de conquistas)  tutorial.js (tour do auxiliar técnico)  jogador.js (ficha do jogador)  festa.js (confete e números animados)
   classificacao.js       tela Classificação (troca de competição ‹ › e abas por fase)
 js/app.js                navegação por hash, ações e autosave
 tests/core.test.js       tabela de jogos, determinismo, balanceamento e uma temporada completa
@@ -357,4 +357,16 @@ distância até o valor "justo" pela fórmula (overall + idade + posição) é r
   que abre e 3 dias antes de fechar, com botão "Ver mercado". A semana antes também vira notícia.
 - **Resultado antes da entrevista**: quando há várias telas ao mesmo tempo, aparecem primeiro os resultados e avisos
   (título, eliminação…), depois a entrevista pós-jogo e por último a coletiva do próximo jogo.
+
+## Tutorial (v17)
+
+- Na **primeira carreira** criada no navegador, o **auxiliar técnico** apresenta o jogo num tour único de 15 passos:
+  Início (diretoria, próximo jogo, objetivos, imprensa) → Elenco (ficha, Fica/Sai/Empresta, mercado) → Escalação
+  (campo, esquema e tática) → Calendário → Clube → Técnico (carreira e conquistas) → volta ao "Avançar".
+- A tela escurece e destaca um elemento por vez, com o balão da fala e o passo atual ("3/15").
+- **Próximo**: clique avança; **segure ~1 s** para pular o tutorial (uma barra enche dentro do botão; soltar antes
+  cancela). "← Voltar" volta um passo. Teclado: Enter/→ avança, ← volta, segurar Esc pula.
+- Visto ou pulado, não aparece de novo (fica guardado no navegador).
+- Botão **?** no topo: refaz só o trecho de uma tela (Início, Elenco, Escalação, Calendário, Clube, Técnico) ou o
+  tutorial completo; ao terminar, volta para a tela onde você estava.
 

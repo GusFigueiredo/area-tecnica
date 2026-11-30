@@ -37,6 +37,7 @@
     window.scrollTo(0, y);
     UI.limitRows(root);
     if (UI.conquistas) { UI.conquistas.attach(app); UI.conquistas.pump(); }
+    if (UI.tutorial) UI.tutorial.maybeStart(app);
     // números sobem animados só quando a tela é aberta (não a cada clique ou dia avançado)
     const key = app.state.id + ':' + app.view;
     if (app.countKey !== key && !app.advancing && UI.festa) UI.festa.countUp(root.querySelector('main'));
@@ -159,10 +160,13 @@
       const coach = (el.value || '').replace(/\s+/g, ' ').trim();
       if (!coach) { UI.toast('Digite o nome do técnico para começar.', 'bad'); el.focus(); return; }
       app.ui.newCoach = '';
+      app.tutorialPending = UI.tutorial && !UI.tutorial.done(); // tour só na primeira carreira deste navegador
       startCareer(C.createCareer({ coach: coach, clubId: app.ui.newClub || 'botafogo' }));
     },
     'cls-state': function (el) { app.ui.cls = app.ui.cls || {}; app.ui.cls.state = el.dataset.st; render(); },
     'coach-edit': function (el) { app.ui.coachEdit = el.dataset.on === '1'; render(); },
+    'help-menu': function (el) { UI.tutorial.helpMenu(app, el); },
+    'tour-section': function (el) { const p = document.getElementById('help-pop'); if (p) p.remove(); UI.tutorial.start(app, el.dataset.sec || null); },
     'ach-tab': function (el) { app.ui.achTab = el.dataset.tab; render(); },
     'ach-sound': function (el) { UI.conquistas.setSound(el.checked); if (el.checked) UI.conquistas.chime('ouro'); },
     'player-card': function (el) { UI.screens.jogador.open(app, el.dataset.id); },
