@@ -1,0 +1,25 @@
+# Universitario (PER) — FotMob, consultado em 27/11/2026
+Diego Romero | GK | 25 | €900K | PER
+Miguel Vargas | GK | 30 | €150K | CHI
+Caín Fara | CB | 32 | €160K | ARG
+Williams Riveros | CB | 34 | €260K | PAR
+Anderson Santamaría | CB | 34 | €260K | PER
+Matías Di Benedetto | CB | 34 | €260K | ARG
+Aldo Corzo | CB | 37 | €150K | PER
+Jorge Gutiérrez | LB, LWB | 28 | €340K | PAN
+Juan Requena | DM, CM, CB | 27 | €180K | ARG
+Jordan Guivin | DM, AM, CM | 28 | €270K | PER
+Jorge Murrugarra | DM, CM | 29 | €190K | PER
+Héctor Fértoli | CM, AM | 31 | €270K | ARG
+Horacio Calcaterra | CM, AM, DM | 37 | €140K | PER
+Jairo Concha | CM, AM, LW, DM | 27 | €800K | PER
+Adrián Quiróz | CM, AM | 27 | €430K | PER
+Andy Polo | RM, RWB, RB | 32 | €230K | PER
+Bryan Reyna | AM | 28 | €390K | PER
+César Inga | LW, LM, CB, LB, LWB | 24 | €980K | PER
+Nicolás Rengifo | LW | 19 | €430K | PER
+José Rivera | ST | 29 | €390K | PER
+Gianluca Lapadula | ST | 36 | €300K | PER
+Édison Flores | ST, AM, CM | 32 | €410K | PER
+Álex Valera | ST | 30 | €970K | PER
+Lisandro Alzugaray | ST, RW | 36 | €260K | ARG

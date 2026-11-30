@@ -1,0 +1,30 @@
+Georgemy | GK | 31 | €310K
+Walter | GK | 39 | €700K
+Alex Muralha | GK | 37 | €340K
+Elias | RB | 27 | €350K
+Daniel Borges | RB | 33 | €290K
+Igor Formiga | RB, RM, RWB | 27 | €2.4M
+Lucas Oliveira | CB | 30 | €620K
+Willian Machado | CB | 30 | €1.7M
+João Victor | CB | 29 | €910K
+Gabriel Knesowitsch | CB | 23 | -
+Reinaldo | LB, LM, LWB | 37 | €560K
+Victor Luís | LB, LM | 33 | €280K
+Denilson | DM, CM | 25 | €1.6M
+José Aldo | DM, CM | 28 | €1.1M
+Neto | DM, CM | 30 | €970K
+Gustavo Cazonatti | DM, CM | 30 | €520K
+Wallisson | DM, CM | 29 | €810K
+Japa | CM, DM | 22 | €1.2M
+Chico | CM, DM | 35 | €290K
+Shaylon | AM, RW, CM, RM | 29 | €670K
+Eduardo | AM, CM, ST | 37 | €330K
+Negueba | RW, LW | 26 | €1.7M
+Edson Carioca | RW, ST, LW | 29 | €1.2M
+Carlos Eduardo | RW, ST | 30 | €330K
+Fernandinho | LW, ST, LM | 29 | €320K
+Alesson | LW, ST | 27 | €1.9M
+André Luís | ST | 32 | €720K
+Gustavo Silva | ST, AM, RW | 29 | €930K
+Bruno Santos | ST | 30 | €1M
+Zé Roberto | ST | 33 | €310K

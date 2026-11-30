@@ -1,0 +1,32 @@
+Rafael Santos | GK | 37 | €330K
+Matheus | GK | 27 | €510K
+Anderson | GK | 28 | €570K
+Gustavo Talles | RB | 23 | €440K
+Dudu | RB | 29 | €410K
+Everton | RB, RM, RWB | 31 | -
+Bruno Tubarão | RB, RM, RWB | 31 | -
+Doma | CB | 28 | €1.1M
+João Paulo | CB | 29 | €290K
+Rafael Thyere | CB | 33 | €290K
+Victor Caetano | CB | 29 | €530K
+Kauan | CB | 23 | -
+Mancha | LB | 25 | €390K
+Fernando | LB, LM, LWB, CM | 27 | €610K
+Bruno Pacheco | LB, LM, LWB | 34 | €330K
+Bruno Matias | DM, CM | 27 | €320K
+Camilo | DM, CM | 27 | €1.5M
+Yago | DM, CM, AM | 31 | €620K
+Vinícius Balieiro | CM | 27 | €280K
+David | CM, DM | 21 | €680K
+Max | CM, RW | 25 | €730K
+Rafael Carvalheira | CM, DM, RW | 27 | -
+Robert | CM | 23 | €1.2M
+Dylan Borrero | RM, LW | 24 | €1.1M
+Giovanni Augusto | AM, ST | 37 | €480K
+Rubens | RW | 23 | €660K
+Kevin Ramírez | RW | 32 | €320K
+Marcinho | LW, RW, ST, AM, LM, RM | 31 | €460K
+Maurício Garcez | LW, ST | 29 | €770K
+Túlio | ST | 22 | -
+Yannick Bolasie | ST | 37 | €370K
+Franco Rossi | ST | 24 | €1.4M

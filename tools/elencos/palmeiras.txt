@@ -1,0 +1,28 @@
+Carlos Miguel | GK | 28 | €9.9M
+Marcelo Lomba | GK | 39 | €330K
+Bruno | GK | 28 | €290K
+Luiz Fernando | GK | 18 | -
+Agustín Giay | RB, RWB | 22 | €14M
+Khellven | RB, RWB, RM, LB | 25 | €6.7M
+Alexander Barboza | CB | 31 | €2.7M
+Bruno Fuchs | CB | 27 | €3.4M
+Gustavo Gómez | CB | 33 | €2.6M
+Murilo | CB | 29 | €5M
+Benedetti | CB | 20 | -
+Jefté | LB | 22 | €4.9M
+Joaquín Piquerez | LB, LWB | 28 | €13M
+Arthur | LB, LWB | 21 | €5.7M
+Andreas Pereira | DM, CM, AM | 30 | €14M
+Marlon Freitas | DM, CM | 31 | €4.5M
+Lucas Evangelista | DM, CM, LW | 31 | €2.2M
+Emiliano Martínez | DM, CB, CM | 27 | €4.7M
+Larson | DM | 21 | -
+Luis Pacheco | DM | 18 | €1.1M
+Jhon Arias | AM, LW, CM, RW, LM, RM | 29 | €16M
+Mauricio | AM, LW, LM, ST, RW | 25 | €19M
+Fabiano | AM | 20 | €460K
+Felipe Anderson | LW | 33 | €1.1M
+Vitor Roque | ST | 21 | €43M
+Paulinho | ST | 26 | €7M
+Ramón Sosa | ST, LW, RW, AM | 27 | €11M
+José López | ST, AM | 25 | €33M

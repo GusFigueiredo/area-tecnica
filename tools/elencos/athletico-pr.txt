@@ -1,0 +1,29 @@
+Mycael | GK | 22 | -
+Santos | GK | 36 | €380K
+Matheus Soares | GK | 21 | -
+Léo | CB | 30 | €910K
+Carlos Terán | CB, RB | 26 | €2.1M
+Dantas | CB | 22 | -
+Juan Aguirre | CB | 30 | €1.3M
+Lucas Esquivel | CB, LWB, LB | 25 | €9.2M
+Arthur Dias | CB | 19 | €20M
+Diogo Riquelme | CB | 21 | €1.3M
+Gastón Benavídez | RWB, CB, RM, RB, LB | 31 | €2.3M
+Gilberto Júnior | RWB | 21 | €1.9M
+Gilberto | RWB, RB | 33 | €1.5M
+Stiven Mendoza | LWB, AM, RW, LM, RM, ST | 34 | €660K
+Claudinho | LWB | 21 | -
+Derik | LWB, LM | 21 | €4.9M
+Luiz Gustavo | DM, CM, CB | 39 | €410K
+Jádson | DM, CM | 33 | €710K
+Juan Portilla | DM, CM | 28 | €4.5M
+Felipinho | CM, DM | 25 | €1.1M
+Bruno Zapelli | CM, AM, LW | 24 | €4.1M
+Leozinho | AM | 27 | €2M
+Dudu | AM, RW | 20 | -
+João Cruz | AM, CM, LW | 20 | €11M
+Kerwin Vargas | RW, ST, AM | 24 | €3.8M
+Alejandro García | ST | 25 | €680K
+Kevin Viveros | ST | 26 | €19M
+Jorge Rivaldo | ST | 23 | €1.9M
+Renan Peixoto | ST | 26 | €1.2M

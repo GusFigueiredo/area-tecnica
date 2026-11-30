@@ -1,0 +1,31 @@
+Guido Herrera | GK | 34 | €1.3M
+Léo Vieira | GK | 36 | €280K
+Ronaldo | GK | 30 | €1.6M
+Román Gómez | RB, CB | 22 | €1.7M
+Marcos Victor | RB, CB | 24 | €800K
+Fred | RB | 20 | -
+Marco Moreno | CB | 25 | €950K
+Kanu | CB | 29 | €1.7M
+David Duarte | CB | 31 | €1.2M
+Luiz Gustavo | CB | 20 | €890K
+Luciano Juba | LB, LWB | 27 | €17M
+Zé Guilherme | LB | 21 | €930K
+Jean Lucas | CM, DM, AM | 28 | €16M
+Éverton Ribeiro | CM, AM | 37 | €670K
+Rodrigo Nestor | CM, LM, DM, AM | 26 | €10M
+Erick | CM, DM | 29 | €4.1M
+Michel Araújo | CM | 30 | €1.7M
+Lautaro López | CM, DM | 21 | €830K
+Caio Alexandre | CM, DM | 27 | €6.4M
+Nicolás Acevedo | CM, RB, DM | 27 | €11M
+David Martins | Midfielder | 19 | €1.5M
+Ademir | RW, RM | 31 | €660K
+Mateo Sanabria | RW | 22 | €2M
+Kauê Furquim | RW | 17 | €5.5M
+Ruan Pablo | RW | 18 | €10M
+Cristian Olivera | RW, RWB, LW | 24 | €5.3M
+Erick Pulga | LW, ST, RW, AM | 26 | €15M
+Alejo Véliz | ST | 23 | €9.4M
+Willian José | ST | 35 | €840K
+Everaldo | ST | 35 | €380K
+Dell | ST | 18 | €5.8M

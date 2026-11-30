@@ -1,0 +1,31 @@
+Pedro Morisco | GK | 22 | €11M
+Keiller | GK | 30 | €290K
+Pedro Rangel | GK | 26 | €1.1M
+Benassi | GK | 22 | €580K
+Tinga | RB | 33 | €290K
+Fabricio Bustos | RB | 30 | €910K
+Lucas Taverna | RB | 19 | -
+Maicon | CB | 38 | €370K
+Rodrigo Moledo | CB | 39 | €280K
+Tiago | CB | 22 | €1.6M
+Jacy | CB | 29 | €2M
+Felipe Jonatan | LB, LWB | 28 | €1.4M
+Bruno Melo | LB, CB | 34 | €360K
+Rodrigo Gelado | LB | 23 | €540K
+Nicolás Fonseca | DM, CM, RW, AM | 28 | €2M
+Sebastián Gómez | DM, AM | 30 | €1.3M
+Thiago Santos | DM | 37 | €300K
+Richard | DM | 32 | €280K
+Vini Paulista | DM | 25 | €650K
+Alejandro Ararat | Midfielder | 20 | €720K
+Brian Ocampo | LM, LW | 27 | €970K
+Josué | AM, ST | 36 | €340K
+Fabinho | AM | 27 | €940K
+Lucas Ronier | RW | 21 | -
+Joaquín Lavega | LW, RW | 21 | €8.1M
+Keno | LW | 37 | €280K
+Breno Lopes | LW, RW, ST, AM | 30 | €2.1M
+Éberth | ST | 24 | €360K
+Pedro Rocha | ST, RW, LW | 32 | €1.4M
+Renato Marques | ST | 22 | €1.3M
+Rodrigo Rodrigues | ST | 30 | €320K

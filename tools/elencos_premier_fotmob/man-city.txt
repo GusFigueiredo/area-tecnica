@@ -1,0 +1,26 @@
+# Manchester City (ENG) — FotMob, consultado em 27/11/2026
+Gianluigi Donnarumma | GK | 27 | €51M | ITA
+Marcus Bettinelli | GK | 34 | €640K | ENG
+Gerónimo Rulli | GK | 34 | €4.4M | ARG
+Matheus Nunes | RB | 28 | €44M | POR
+Rico Lewis | RB | 22 | €31M | ENG
+Rúben Dias | CB | 29 | €58M | POR
+Marc Guéhi | CB | 26 | €75M | ENG
+Vitor Reis | CB | 20 | €41M | BRA
+Abdukodir Khusanov | CB, RB | 22 | €63M | UZB
+Rayan Aït-Nouri | LB, LW | 25 | €44M | ALG
+Joško Gvardiol | LB, CB | 24 | €74M | CRO
+Nico O'Reilly | LB, DM, LW, AM | 21 | €79M | ENG
+Josh Wilson-Esbrand | LB | 23 | €700K | ENG
+Elliot Anderson | DM, CM | 24 | €100M | ENG
+Mateo Kovačić | DM, AM | 32 | €6.1M | CRO
+Ayyoub Bouaddi | DM, CM, RB | 19 | €130M | MAR
+Rayan Cherki | AM, RW, LW, CM | 23 | €99M | FRA
+Enzo Fernández | AM, DM, CM, LW | 25 | €110M | ARG
+Phil Foden | AM, RW, LW, ST | 26 | €63M | ENG
+Iliman Ndiaye | RW, LW, AM | 26 | €71M | SEN
+Allan | RW, RM, RWB, LW | 22 | €40M | BRA
+Antoine Semenyo | RW, LW, ST, RM | 26 | €74M | GHA
+Ryan McAidoo | RW | 18 | €14M | ENG
+Jérémy Doku | LW, AM | 24 | €79M | BEL
+Erling Haaland | ST | 26 | €160M | NOR

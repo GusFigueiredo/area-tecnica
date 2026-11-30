@@ -1,0 +1,26 @@
+# Independiente del Valle (ECU) — FotMob, consultado em 27/11/2026
+Aldair Quintana | GK | 32 | €840K | COL
+Guido Villar | GK | 28 | €770K | ARG
+Bolivar Pico | GK | 25 | - | ECU
+Jhon Espinoza | RB | 27 | €400K | ECU
+Daykol Romero | RB | 25 | €870K | ECU
+Luis Zárate | CB | 26 | €340K | PAR
+Richard Schunke | CB | 34 | €170K | ECU
+Mateo Carabajal | CB | 29 | €690K | ARG
+Juan Viacava | CB | 27 | €380K | URU
+Gustavo Cortéz | LB, LWB | 29 | €670K | ECU
+Layan Loor | LB, LWB | 25 | €930K | ECU
+Jordy Alcívar | DM, CM | 27 | €1.4M | ECU
+Jhegson Méndez | DM, CM | 29 | €430K | ECU
+Patrik Mercado | AM | 23 | €4.8M | ECU
+Youri Ochoa | AM, DM | 21 | €430K | ECU
+Júnior Sornoza | AM, CM, ST | 32 | €680K | ECU
+Ronald Briones | AM, CM, LW | 26 | €1.2M | ECU
+Juan Cazares | AM | 34 | €160K | ECU
+Hugo Quintana | AM, CM, LW | 25 | €1.8M | PAR
+Matías Perelló | RW, LW | 24 | €1.8M | ARG
+Arón Rodríguez | RW, LW | 27 | €650K | ECU
+Jean Arroyo | RW | 23 | €300K | ECU
+Emerson Pata | LW | 22 | €2.1M | ECU
+Carlos González | ST | 33 | €750K | PAR
+Djorkaeff Reasco | ST | 27 | €940K | ECU

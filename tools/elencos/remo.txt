@@ -1,0 +1,27 @@
+Marcelo Rangel | GK | 38 | €410K
+Ygor Vinhas | GK | 32 | €280K
+Ivan | GK | 29 | €300K
+João Lucas | RB | 28 | €940K
+Matheus Alexandre | RB | 27 | €630K
+Marcelinho | RB, RWB, RW | 28 | €270K
+Matheus Felipe | CB | 28 | €600K
+Léo Andrade | CB | 28 | €300K
+Marllon | CB | 34 | €550K
+Duplexe Tchamba | CB | 28 | €650K
+Zé Ivaldo | CB | 29 | €1.2M
+Marlon | LB, LWB, CB | 32 | €350K
+Mayk | LB | 27 | €580K
+Patrick de Paula | DM, CM, AM | 26 | €300K
+Leonel Picco | DM, CM | 28 | €1.8M
+Zé Welison | DM, CB, CM | 31 | €650K
+Edson Fernando | DM, CM | 28 | €290K
+Vitor Bueno | AM, ST | 32 | €900K
+David Braga | AM, RM, RW | 24 | -
+Zé Ricardo | AM, DM, CM, ST | 27 | €420K
+Jáderson | RW | 26 | €570K
+Antonio Galeano | RW, LW, ST | 26 | €2.1M
+Yago Pikachu | RW, AM | 34 | €420K
+Jajá | LW, RW, AM, LM | 28 | €1.2M
+Gabriel Taliari | ST, AM, LW, LM | 29 | -
+Eduardo Melo | ST | 25 | €410K
+Poveda | ST | 28 | €570K

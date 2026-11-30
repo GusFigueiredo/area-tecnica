@@ -1,0 +1,27 @@
+# Vélez Sarsfield (ARG) — FotMob, consultado em 27/11/2026
+Tomás Marchiori | GK | 31 | €1.5M | ARG
+Facundo Sanguinetti | GK | 25 | €2M | ARG
+Franco Villalba | GK | 20 | - | ARG
+Joaquín García | RB | 25 | €2.4M | ARG
+Jano Gordon | RB | 22 | €1.5M | ARG
+Emanuel Mammana | CB | 30 | €1.7M | ARG
+Lisandro Magallán | CB | 33 | €1.1M | ARG
+Leo Cristaldo | CB | 17 | - | PAR
+Thiago Silvero | CB, RB | 20 | €1.2M | ARG
+Ulises Piedrabuena | DEFENDER | 18 | - | ARG
+Elías Gómez | LB | 32 | €1.1M | ARG
+Claudio Baeza | DM | 32 | €910K | CHI
+Lucas Robertone | DM | 29 | €1.4M | ARG
+Rodrigo Aliendro | DM | 35 | €550K | ARG
+Luca Feler | DM | 18 | €1.2M | ARG
+Tomás Nosei | MIDFIELDER | 18 | - | ARG
+Diego Valdés | AM | 32 | €1.7M | CHI
+Manuel Lanzini | AM, LW | 33 | €460K | ARG
+Matías Pellegrini | RW, LW | 26 | €960K | ARG
+Thiago Aguirre | RW | 17 | - | ARG
+Álex Verón | LW | 18 | €1.9M | ARG
+Matías Arias | LW | 19 | €1M | ARG
+Juan Policella | LW, AM, RW | 17 | - | ARG
+Dilan Godoy | ST, LW | 20 | €1.2M | ARG
+Ronaldo Martínez | ST | 30 | €2.3M | PAR
+Lautaro Piola | ATTACKER | 18 | - | ARG

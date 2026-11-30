@@ -1,0 +1,30 @@
+Diógenes | GK | 25 | €660K
+João Paulo | GK | 31 | €1.4M
+Gabriel Brazão | GK | 26 | €14M
+Igor Vinícius | RB | 29 | €1.6M
+Rodinei | RB, RW | 34 | €840K
+Gabriel Menino | RB, CM, RM | 26 | €6.9M
+Lucas Veríssimo | CB | 31 | €2.2M
+Luan Peres | CB, LB | 32 | €630K
+João Ananias | CB | 19 | €8M
+Marcelo Tórrez | CB | 20 | -
+Gonzalo Escobar | LB | 29 | €940K
+Vinicius Lira | LB | 19 | -
+João Schmidt | DM, CM | 33 | €610K
+Arthur | DM, CM, AM | 30 | €1.8M
+Willian Arão | DM, CB, CM | 34 | €830K
+Christian Oliva | DM, CM | 30 | €1.2M
+Gustavo Henrique | DM, CM, RM | 21 | -
+Neymar | AM, ST, LW | 34 | €3M
+Philippe Coutinho | AM, RW | 34 | €1.3M
+Benjamín Rollheiser | AM, RW, ST | 26 | €11M
+Lima | AM | 30 | €1.4M
+Gustavo Caballero | RW, LW, ST | 25 | €1.1M
+Miguelito | RW, ST, AM, LW | 22 | -
+Gabriel Bontempo | RW, CM, AM, DM | 21 | €15M
+Éverton | LW, RW | 30 | €2.2M
+Moisés | LW, LM | 30 | €1.5M
+Álvaro Barreal | LW, RW, LM, LB, AM | 26 | €7M
+Gabriel Barbosa | ST | 30 | €3.9M
+Thaciano | ST, LW | 31 | €1M
+Rony | ST, LW, RM | 31 | €2.2M

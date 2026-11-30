@@ -1,0 +1,29 @@
+# LDU Quito (ECU) — FotMob, consultado em 27/11/2026
+Gonzalo Valle | GK | 30 | €1.4M | ECU
+Alexis Villa | GK | 25 | €270K | ECU
+Alexander Domínguez | GK | 39 | €150K | ECU
+José Quintero | RB, RWB, RM, CB | 36 | €140K | ECU
+Josué Cuero | RB, RM | 25 | €320K | ECU
+Marcelo Weigandt | RB, RWB, RM | 26 | €1.2M | ARG
+Richard Mina | CB | 27 | €340K | ECU
+Ricardo Adé | CB | 36 | €310K | HAI
+Patrick Ortiz | CB | 21 | €260K | ECU
+Gian Franco Allala | CB | 29 | €220K | URU
+Leonel Quiñónez | CB, LB, LWB | 33 | €150K | ECU
+Luis Segovia | CB, LB | 29 | €570K | ECU
+José Carabalí | LWB, LM, LB, LW | 29 | €720K | ECU
+Yerlin Quiñónez | LWB, LW, RM, LM | 25 | €1.1M | ECU
+Juanse | DM, CM | 20 | €1.7M | ECU
+Sebastián González | CM, DM | 23 | €350K | ECU
+Jesús Pretell | CM, DM | 27 | €440K | PER
+Gabriel Villamíl | CM, AM, DM, LW | 25 | €960K | BOL
+Fernando Cornejo | CM, DM, AM, RW | 30 | €570K | CHI
+Ederson Castillo | CM | 17 | €870K | ECU
+Iván Zambrano | CM, AM, DM, RB | 29 | €680K | ECU
+Kevin Velasco | LM, LW, AM | 27 | €210K | ECU
+Lucas Rodríguez | AM, ST | 29 | €1.3M | ARG
+Alexander Alvarado | AM, LW | 27 | €860K | ECU
+Alejandro Tobar | AM, CM | 26 | €880K | ECU
+Michael Estrada | ST | 30 | €590K | ECU
+Janner Corozo | ST, RW, LW, LM | 31 | €850K | ECU
+Deyverson | ST | 35 | €250K | BRA

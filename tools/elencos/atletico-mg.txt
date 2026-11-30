@@ -1,0 +1,30 @@
+Gabriel Delfim | GK | 24 | €620K
+Everson | GK | 36 | €1.1M
+Robert | GK | 21 | -
+Natanael | RB, CB, RWB | 24 | €4.7M
+Ángelo Preciado | RB, RM, RWB | 28 | €2.2M
+Léo Duarte | CB | 30 | €1.5M
+Ruan | CB | 27 | €3.4M
+Lyanco | CB | 29 | €2.5M
+Vitor Hugo | CB | 35 | €640K
+Luís Gustavo | Defender | 20 | -
+Renan Lodi | LB, LWB, LM | 28 | €11M
+Kauã Pascini | LB, LWB | 18 | €5.9M
+Alexsander | DM, CM, AM | 23 | €6.3M
+Maycon | DM, CM | 29 | €1.5M
+Kevin Castaño | DM, CM, AM | 26 | €5M
+Igor Gomes | DM, LW, CM, ST, AM | 27 | €1.4M
+Alan Franco | DM, CM, RB, CB, RM, AM | 28 | €2.7M
+Tomás Pérez | DM, CM | 21 | €5.1M
+Mamady Cissé | DM, RW, CM | 19 | €2.1M
+Fred | AM, DM, CM | 33 | €2.6M
+Alan Minda | AM, LW, RW | 23 | €7.3M
+Victor Hugo | AM, RW, DM, CM, ST, RM, LW | 22 | €10M
+Gustavo Scarpa | RW, AM, RWB | 32 | €2.4M
+Tomás Cuello | RW, AM, LM, RWB, LW | 26 | €9M
+Bernard | LW, AM, RW, CM, RM | 34 | €660K
+Dudu | LW, AM | 34 | €730K
+Mateo Cassierra | ST | 29 | €8.3M
+Thiago Borbas | ST | 24 | €4.2M
+Reinier | ST, AM | 24 | €4.8M
+Cauã Soares | ST | 18 | €2.1M

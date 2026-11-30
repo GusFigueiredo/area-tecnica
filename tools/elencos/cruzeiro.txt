@@ -1,0 +1,30 @@
+Cássio | GK | 39 | €450K
+Marcelo | GK | 20 | -
+Leonardo | GK | 24 | €840K
+Otávio | GK | 20 | €2.3M
+Kauã Moraes | RB, LB | 20 | -
+William | RB | 31 | €1.4M
+Fágner | RB | 37 | €370K
+Fabrício Bruno | CB | 30 | €8.2M
+Lucas Villalba | CB, LB | 32 | €910K
+Jonathan Jesus | CB | 22 | €15M
+João Marcelo | CB | 26 | €2.2M
+Matías Viña | LB | 29 | €1.7M
+Gabriel Rojas | LB, LM, LWB | 29 | €2.5M
+Zé Lucas | DM, CM | 18 | €12M
+Matheus Henrique | DM, CM | 28 | €5.1M
+Gérson | DM, LW, CM, RW | 29 | €18M
+Lucas Silva | DM | 33 | €550K
+Lucas Romero | DM, CM | 32 | €1.9M
+Matheus Pereira | AM, ST | 30 | €16M
+João Costa | RW, LWB, RM, LM | 21 | -
+Marquinhos | RW | 23 | €2M
+Gabriel Pec | RW, AM | 25 | €7.1M
+Keny Arroyo | RW, LW, RM | 20 | €16M
+Luis Sinisterra | LW | 27 | €11M
+Wesley | LW, RM | 21 | -
+Wanderson | LW | 32 | €1.9M
+Bruno Rodrigues | ST, RW, AM, LW | 29 | €1M
+Kaio Jorge | ST | 24 | €25M
+Néiser Villarreal | ST | 21 | -
+Luciano Rodríguez | ST, RM, LW, LM | 23 | €11M

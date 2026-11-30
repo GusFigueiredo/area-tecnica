@@ -1,0 +1,33 @@
+Agustín Rossi | GK | 31 | €7.9m
+Andrew | GK | 25 | €5.2m
+Dyogo | GK | 22 | €370k
+Gabriel Werneck | GK | 17 | -
+Guillermo Varela | RB | 33 | €1.1m
+Emerson Royal | RB, LB | 27 | €4.8m
+Daniel Sales | RB | 20 | -
+Léo Ortiz | CB | 30 | €10m
+Léo Pereira | CB | 30 | €8.9m
+Danilo | CB, RB | 35 | €950k
+Vitão | CB | 26 | €11m
+João Victor | CB | 19 | -
+Ayrton Lucas | LB | 29 | €2.5m
+Alex Sandro | LB | 35 | €1.1m
+Johnny Góes | LB | 19 | -
+Erick Pulgar | DM | 32 | €2.6m
+Saúl | DM | 32 | €1.1m
+Nicolás de la Cruz | DM | 29 | €5.5m
+Jorginho | DM | 34 | €2.5m
+Evertton Araújo | DM, CM | 23 | €17m
+Juan Sayago | Midfielder | 19 | -
+Giorgian De Arrascaeta | AM | 32 | €14m
+Anthony Valencia | AM, RWB, CM, DM | 23 | €1.6m
+Lucas Paquetá | AM, DM, CM, RW | 29 | €25m
+Luiz Araújo | RW | 30 | €4.9m
+Jorge Carrascal | RW, AM, LW | 28 | €16m
+Gonzalo Plata | RW, ST, LW | 26 | €10m
+Douglas Telles | RW | 19 | -
+Samuel Lino | LW, AM | 26 | €22m
+Joshua | LW | 19 | -
+Pedro | ST | 29 | €18m
+Bruno Henrique | ST, LW | 35 | €900k
+Joaquín Freitas | ST, RW | 19 | €5.8m

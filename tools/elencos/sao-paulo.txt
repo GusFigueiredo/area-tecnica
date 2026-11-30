@@ -1,0 +1,30 @@
+Rafael | GK | 37 | €1.1M
+Carlos Coronel | GK | 29 | €1.1M
+Young | GK | 24 | -
+Cédric Soares | RB, RWB, RM | 35 | €550K
+Lucas Ramon | RB, RWB | 32 | €760K
+Aurélio Buta | RB, RM | 29 | €860K
+Rafael Tolói | CB | 36 | €440K
+Robert Arboleda | CB | 35 | €630K
+Domingos Duarte | CB | 31 | €1.2M
+Newton | CB, DM, CM | 26 | €2.2M
+Sabino | CB | 30 | €1.2M
+Matheus Belém | CB | 23 | €550K
+Iago | LB, LWB | 29 | €2.1M
+Enzo Díaz | LB, LWB | 30 | €2M
+Wendell | LB, LWB | 33 | €960K
+Pedro Lima | RWB, RB, RM | 20 | €6.2M
+Marcos Antônio | DM, CM, LM, RW | 26 | €14M
+Damián Bobadilla | DM, CM, AM | 25 | €5.5M
+Pablo Maia | DM, CM | 24 | €4M
+Danielzinho | DM, CM, CB | 32 | €1.1M
+Lucas Moura | AM | 34 | €1.1M
+Gustavo Santana | AM | 21 | €1.5M
+Artur | RW, AM, RM | 28 | €7.1M
+Ferreira | LW, LM, ST | 28 | €2M
+Victor Sá | LW | 32 | €1.5M
+Ryan Francisco | LW | 20 | €6.6M
+Cauly | LW, AM | 31 | €1.5M
+Jonathan Calleri | ST | 33 | €1.4M
+Luciano | ST, AM | 33 | €1M
+André | ST, AM | 29 | €1.8M

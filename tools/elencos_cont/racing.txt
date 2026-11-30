@@ -1,0 +1,28 @@
+# Racing Club (ARG) — FotMob, consultado em 27/11/2026
+Facundo Cambeses | GK | 29 | €2.7M | ARG
+Matías Tagliamonte | GK | 28 | €570K | ARG
+Thiago De Bellis | GK | 21 | - | ARG
+Ezequiel Cannavo | RB | 24 | €2M | ARG
+Juan Barinaga | RB | 26 | €2.2M | ARG
+Matías Pérez | CB | 27 | €1.7M | ARG
+Marco Di Césare | CB | 24 | €4.9M | ARG
+Nazareno Colombo | CB | 27 | €1.8M | ARG
+Gonzalo Escudero | CB | 19 | €790K | ARG
+Pacha Espino | LB, LW, RB | 34 | €680K | URU
+Ignacio Rodríguez | LB, LWB | 24 | - | ARG
+Matías Kranevitter | DM, CM | 33 | €250K | ARG
+Alan Forneris | CM | 21 | €1M | ARG
+Matko Miljevic | CM, LM, DM, AM | 25 | €2.6M | USA
+Ulises Ortegoza | CM, DM, AM | 29 | €1.2M | CHI
+Gastón Lodico | CM, DM, RM | 28 | €2.3M | ARG
+Adrián Fernández | CM, AM, LW | 25 | €680K | ARG
+Leonel Pérez | CM, DM | 22 | €6.7M | ARG
+Alejandro Tello | CM, DM | 18 | €1M | ARG
+Matías Zaracho | RW, CM, DM, AM | 28 | €2.3M | ARG
+Valentín Carboni | RW | 21 | €9.1M | ARG
+Duván Vergara | LW | 30 | €1.2M | COL
+Tomás Conechny | LW, ST | 28 | €1.7M | ARG
+Adrián Martínez | ST | 34 | €1.7M | ARG
+Elías Torres | ST | 25 | €850K | ARG
+Leandro Córdoba | ST, RW, LW | 21 | - | ARG
+Lautaro Díaz | ST, RW, AM | 28 | €1.2M | ARG

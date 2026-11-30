@@ -1,0 +1,25 @@
+# Leeds United (ENG) — FotMob, consultado em 27/11/2026
+James Trafford | GK | 24 | €46M | ENG
+Michael Zetterer | GK | 31 | €2.7M | GER
+Alex Cairns | GK | 33 | €810K | ENG
+Tarik Muharemović | CB | 23 | €50M | BIH
+Joe Rodon | CB | 29 | €20M | WAL
+Jaka Bijol | CB | 27 | €23M | SVN
+James Justin | CB, LWB, RWB, LM, RM | 28 | €18M | ENG
+Nico Elvedi | CB | 30 | €15M | SUI
+Jayden Bogle | RWB, RM | 26 | €21M | ENG
+Melvin Bard | LWB, LB, CB, LM | 26 | €12M | FRA
+Gabriel Gudmundsson | LWB, LM, LB | 27 | €27M | SWE
+Sean Longstaff | DM, AM, CM | 29 | €14M | ENG
+Ao Tanaka | DM, CM | 28 | €15M | JPN
+Ethan Ampadu | CM, DM, CB | 26 | €44M | WAL
+Anton Stach | CM, AM, DM, RM | 28 | €39M | GER
+Ilia Gruev | CM, DM | 26 | €13M | BUL
+Brenden Aaronson | AM, CM, LM, ST, RW, LW | 26 | €25M | USA
+Noah Okafor | AM, ST | 26 | €39M | SUI
+Mateo Joseph | RW, ST | 22 | €6.7M | ESP
+Daniel James | RW, RWB, RM, AM | 29 | €12M | WAL
+Harry Wilson | RW, AM, ST | 29 | €23M | WAL
+Jean-Mattéo Bahoya | LW, AM | 21 | €29M | FRA
+Dominic Calvert-Lewin | ST | 29 | €22M | ENG
+Lukas Nmecha | ST | 27 | €8.4M | GER

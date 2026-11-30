@@ -1,0 +1,27 @@
+# Peñarol (URU) — FootballTransfers (ETV), consultado em 27/11/2026
+Washington Aguerre | GK | 33 | €400K | URU
+Sebastián Britos | GK | 38 | €60K | URU
+Lucas Ferreira | CB, RB | 26 | €1.3M | URU
+Nahuel Herrera | CB | 21 | €3.5M | URU
+Franco Romero | CB | 31 | €400K | URU
+Germán Pezzella | CB | 35 | €700K | ARG
+Mauricio Lemos | CB | 30 | €300K | URU
+Maximiliano Olivera | LB | 34 | €200K | URU
+Lucas Hernández | LB | 34 | €200K | URU
+Thiago Espinosa | LB, LM | 22 | €1.6M | URU
+Diego Laxalt | LB, DM, CM | 33 | - | URU
+Eric Remedi | DM, CM | 31 | €600K | ARG
+Jesús Trindade | DM, CM | 33 | €200K | URU
+Eduardo Darias | CM, DM | 28 | €900K | URU
+Nicolás Fernández | CM, DM | 28 | €1.5M | URU
+Tomás Olase | DM | 22 | - | URU
+Franco González | AM, CM | 22 | €500K | URU
+Leonardo Fernández | AM, RM | 28 | €2.3M | URU
+Stiven Muhlethaler | RM | 20 | €400K | URU
+Luis Angulo | LW, RM | 22 | €1.6M | COL
+Javier Cabrera | RW, ST | 34 | €300K | URU
+Matías Arezo | ST | 24 | €5.2M | URU
+Facundo Batista | ST, AM | 27 | €600K | URU
+Jonathan Rodríguez | ST, LM | 33 | €600K | URU
+Abel Hernández | ST | 36 | €400K | URU
+Luciano González | ST | 20 | €400K | URU

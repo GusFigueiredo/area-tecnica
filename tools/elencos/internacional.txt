@@ -1,0 +1,28 @@
+Sergio Rochet | GK | 33 | €920K
+Anthoni | GK | 24 | €3.3M
+Kauan | GK | 23 | €570K
+Matheus Cunha | GK | 25 | €1.9M
+Braian Aguirre | RB, RWB | 26 | €1.9M
+Guillermo Maripán | CB | 32 | €1.6M
+Félix Torres | CB | 29 | €1.4M
+Bruno Gomes | CB, RB, DM, CM | 25 | €6.8M
+Juninho | CB | 31 | €580K
+Gabriel Mercado | CB | 39 | €430K
+Victor Gabriel | CB | 22 | €5.3M
+Luiz Felipe | LB | 20 | -
+Alexandro Bernabéi | LB, LM, AM, LWB, LW | 26 | €9M
+Matheus Bahia | LWB, LB, LM | 27 | €1.8M
+Rodrigo Villagra | DM, CM | 25 | €3.9M
+Bruno Henrique | DM, CM | 37 | €350K
+Ronaldo | DM, CM | 30 | €1.1M
+Paulinho | DM, CM | 29 | €900K
+Thiago Maia | DM, CM | 29 | €1.1M
+Vitinho | RM, RW, RWB, AM, ST | 27 | €3.6M
+Alan Patrick | AM, ST, CM | 35 | €1.5M
+Allex | AM, LW, RWB | 20 | -
+Johan Carbonero | AM, ST, LW, RW, RM | 27 | €6.7M
+Niclas Eliasson | RW | 30 | €1.8M
+Calebe | RW, RM | 26 | €1.3M
+Kayky | LW | 23 | €4.5M
+Alerrandro | ST, AM | 26 | €2M
+Antonio Sanabria | ST | 30 | €2.2M

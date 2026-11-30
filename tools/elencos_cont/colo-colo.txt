@@ -1,0 +1,27 @@
+# Colo-Colo (CHI) — FotMob, consultado em 27/11/2026
+Fernando de Paul | GK | 35 | €160K | CHI
+Eduardo Villanueva | GK | 22 | €300K | CHI
+Vozinha | GK | 40 | €180K | CPV
+Matías Fernández | RB, RM, RWB | 31 | €130K | CHI
+Jonathan Villagra | CB | 25 | €930K | CHI
+Joaquín Sosa | CB | 24 | €890K | URU
+Iván Román | CB, RB | 20 | €1.8M | CHI
+Javier Méndez | CB | 31 | €210K | URU
+Erick Wiemberg | CB, LB, LM | 32 | €250K | CHI
+Arturo Vidal | DM, CM, CB | 39 | €140K | CHI
+Bastián Silva | RWB | 21 | €260K | CHI
+Jeyson Rojas | RWB, RB, RM, CB | 24 | €490K | CHI
+Diego Ulloa | LWB, LM, LB, CB | 23 | €920K | CHI
+Tomás Alarcón | DM, CM, AM | 27 | €260K | CHI
+Felipe Méndez | CM, DM, AM | 27 | €1.1M | CHI
+Álvaro Madrid | CM, AM, DM, RW | 31 | €380K | CHI
+Marcos Bolados | CM | 30 | €150K | CHI
+Leandro Hernández | AM, RW, LW, ST | 21 | €1.3M | CHI
+Francisco Marchant | RW, RM, LW | 20 | €980K | CHI
+Lautaro Pastrán | LW, AM, ST | 24 | €540K | CHI
+Claudio Aquino | LW, CM | 35 | €190K | ARG
+Javier Correa | ST | 34 | €640K | ARG
+Maximiliano Romero | ST, RW | 27 | €1.7M | ARG
+Yastin Cuevas | ST | 18 | €630K | CHI
+Gedeón Díaz | LW, LWB | 18 | - | VEN
+Cristian Díaz | DM | 18 | - | CHI

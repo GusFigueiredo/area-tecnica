@@ -1,0 +1,27 @@
+# Independiente (ARG) — FotMob, consultado em 27/11/2026
+Santiago Mele | GK | 29 | €1.4M | URU
+Joaquín Blázquez | GK | 25 | €340K | ARG
+Rodrigo Rey | GK | 35 | €810K | ARG
+Santiago Arias | RB | 34 | €850K | COL
+Leonardo Godoy | RB | 31 | €870K | ARG
+Franco Calderón | CB | 28 | €860K | ARG
+Juan Fedorco | CB | 25 | €690K | ARG
+Sebastián Valdéz | CB | 31 | €1.1M | ARG
+Joshua Velárdez | DEFENDER | 20 | - | PAR
+Nahuel Banegas | LB | 30 | €770K | ARG
+Jonathan De Irastorza | LB | 21 | €630K | ARG
+Facundo Zabala | LB | 27 | €1.2M | ARG
+Mateo Pérez Curci | DM, CM, AM | 20 | €3.7M | ARG
+Iván Marcone | DM, CM | 36 | €450K | ARG
+David Martínez | DM, CM | 22 | - | ARG
+Facundo Cruz | DM | 20 | - | ARG
+Maximiliano Meza | CM, RW, LW, AM | 33 | €520K | ARG
+Joel Medina | CM | 19 | €830K | ARG
+Luciano Cabral | AM, CM | 31 | €660K | CHI
+Lautaro Millán | AM | 21 | - | CHI
+Santiago Gabriel Montiel | RW, AM | 26 | €2.6M | ARG
+Imanol Machuca | LW | 26 | €1.7M | MAS
+Matías Abaldo | LW | 22 | €6.7M | URU
+Ezequiel Ávila | ST | 32 | €970K | ARG
+Iván Morales | ST, RW | 27 | €1.2M | CHI
+Felipe Tempone | ST | 20 | - | ARG

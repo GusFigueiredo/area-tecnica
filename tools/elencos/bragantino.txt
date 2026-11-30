@@ -1,0 +1,30 @@
+Cleiton | GK | 29 | €3.4M
+Tiago Volpi | GK | 35 | €640K
+Fabrício | GK | 26 | €630K
+Agustín Sant'Anna | RB | 29 | €2.2M
+José Hurtado | RB | 24 | €2.2M
+Guzmán Rodríguez | CB | 26 | €2.3M
+Eduardo Santos | CB | 28 | €750K
+Alix | CB | 27 | €3.5M
+Gustavo Marques | CB | 25 | €5.7M
+Weimar Vivas | Defender | 20 | -
+Vanderlan | LB | 24 | €3.8M
+Juninho Capixaba | LB | 29 | €7M
+Fabinho | DM, CM | 24 | €5.5M
+Gabriel | DM, CM | 34 | €550K
+Ramires | DM, AM, CM | 26 | €2.1M
+Ignacio Sosa | DM, CM | 23 | €6.1M
+Rodriguinho | DM, AM, CM | 22 | €8.2M
+Patrick | DM | 22 | €1.4M
+Matheus Fernandes | DM, CM | 28 | €960K
+Gustavinho | CM, DM, AM | 22 | €5.2M
+Bruninho | CM | 23 | €1.1M
+Wallace Yan | AM, ST | 21 | €6.1M
+Lucas Barbosa | RW, AM, RM | 25 | €9M
+José Herrera | RW, LW, RM, ST | 23 | -
+Praxedes | LW | 24 | €880K
+Fernando | LW, ST | 27 | €1.2M
+Vinicinho | LW | 22 | €4.9M
+Henry Mosquera | LW, LM | 25 | €2.5M
+Eduardo Sasha | ST, AM | 34 | €680K
+Isidro Pitta | ST | 27 | €9M

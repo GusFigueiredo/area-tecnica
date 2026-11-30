@@ -1,0 +1,21 @@
+# Nacional (URU) — FootballTransfers (ETV), consultado em 27/11/2026
+Alexis Martín Arias | GK | 34 | €400K | ARG
+Ignacio Suárez | GK | 24 | €300K | URU
+Luis Mejía | GK | 35 | €200K | PAN
+Emiliano Ancheta | RB | 27 | €900K | URU
+Gastón Martirena | RB, RM | 26 | €2.5M | URU
+Nicolás Rodríguez | RB, LB | 35 | €200K | URU
+Francisco Calvo | CB, LB | 34 | €400K | CRC
+Agustín Rogel | CB | 29 | €400K | URU
+Sebastián Coates | CB | 36 | €200K | URU
+Camilo Cándido | LB | 31 | €200K | URU
+Bruno Zuculini | DM, CM | 33 | €400K | ARG
+Lucas Rodríguez | CM, DM | 33 | €200K | URU
+Luciano Boggio | CM, DM | 27 | €900K | URU
+Santiago Silva | CM | 22 | €1.1M | URU
+Rubén Botta | AM, CM | 36 | €400K | ARG
+Alejandro Martínez | RW, LM | 29 | €300K | URU
+Tomás Verón Lupi | RW, CM | 26 | €900K | URU
+Tiziano Correa | ST | 22 | €800K | URU
+Maximiliano Silvera | ST | 29 | €1.2M | URU
+Maxi Gómez | ST | 30 | €1.6M | URU

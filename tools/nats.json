@@ -1,0 +1,362 @@
+{
+"Albanie": {
+"code": "ALB",
+"flag": "🇦🇱",
+"pt": "Albânia"
+},
+"Algérie": {
+"code": "ALG",
+"flag": "🇩🇿",
+"pt": "Argélia"
+},
+"Allemagne": {
+"code": "GER",
+"flag": "🇩🇪",
+"pt": "Alemanha"
+},
+"Angleterre": {
+"code": "ENG",
+"flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+"pt": "Inglaterra"
+},
+"Argentine": {
+"code": "ARG",
+"flag": "🇦🇷",
+"pt": "Argentina"
+},
+"Australie": {
+"code": "AUS",
+"flag": "🇦🇺",
+"pt": "Austrália"
+},
+"Autriche": {
+"code": "AUT",
+"flag": "🇦🇹",
+"pt": "Áustria"
+},
+"Belgique": {
+"code": "BEL",
+"flag": "🇧🇪",
+"pt": "Bélgica"
+},
+"Bosnie-Herzégovine": {
+"code": "BIH",
+"flag": "🇧🇦",
+"pt": "Bósnia"
+},
+"Brésil": {
+"code": "BRA",
+"flag": "🇧🇷",
+"pt": "Brasil"
+},
+"Bulgarie": {
+"code": "BUL",
+"flag": "🇧🇬",
+"pt": "Bulgária"
+},
+"Burkina Faso": {
+"code": "BFA",
+"flag": "🇧🇫",
+"pt": "Burkina Faso"
+},
+"Cameroun": {
+"code": "CMR",
+"flag": "🇨🇲",
+"pt": "Camarões"
+},
+"Canada": {
+"code": "CAN",
+"flag": "🇨🇦",
+"pt": "Canadá"
+},
+"Chili": {
+"code": "CHI",
+"flag": "🇨🇱",
+"pt": "Chile"
+},
+"Colombie": {
+"code": "COL",
+"flag": "🇨🇴",
+"pt": "Colômbia"
+},
+"Corée du Sud": {
+"code": "KOR",
+"flag": "🇰🇷",
+"pt": "Coreia do Sul"
+},
+"Croatie": {
+"code": "CRO",
+"flag": "🇭🇷",
+"pt": "Croácia"
+},
+"Côte d'Ivoire": {
+"code": "CIV",
+"flag": "🇨🇮",
+"pt": "Costa do Marfim"
+},
+"Danemark": {
+"code": "DEN",
+"flag": "🇩🇰",
+"pt": "Dinamarca"
+},
+"Espagne": {
+"code": "ESP",
+"flag": "🇪🇸",
+"pt": "Espanha"
+},
+"France": {
+"code": "FRA",
+"flag": "🇫🇷",
+"pt": "França"
+},
+"Gambie": {
+"code": "GAM",
+"flag": "🇬🇲",
+"pt": "Gâmbia"
+},
+"Ghana": {
+"code": "GHA",
+"flag": "🇬🇭",
+"pt": "Gana"
+},
+"Grèce": {
+"code": "GRE",
+"flag": "🇬🇷",
+"pt": "Grécia"
+},
+"Géorgie": {
+"code": "GEO",
+"flag": "🇬🇪",
+"pt": "Geórgia"
+},
+"Haïti": {
+"code": "HAI",
+"flag": "🇭🇹",
+"pt": "Haiti"
+},
+"Hongrie": {
+"code": "HUN",
+"flag": "🇭🇺",
+"pt": "Hungria"
+},
+"Irlande": {
+"code": "IRL",
+"flag": "🇮🇪",
+"pt": "Irlanda"
+},
+"Irlande du Nord": {
+"code": "NIR",
+"flag": "🇬🇧",
+"pt": "Irlanda do Norte"
+},
+"Islande": {
+"code": "ISL",
+"flag": "🇮🇸",
+"pt": "Islândia"
+},
+"Israël": {
+"code": "ISR",
+"flag": "🇮🇱",
+"pt": "Israel"
+},
+"Italie": {
+"code": "ITA",
+"flag": "🇮🇹",
+"pt": "Itália"
+},
+"Jamaïque": {
+"code": "JAM",
+"flag": "🇯🇲",
+"pt": "Jamaica"
+},
+"Japon": {
+"code": "JPN",
+"flag": "🇯🇵",
+"pt": "Japão"
+},
+"Luxembourg": {
+"code": "LUX",
+"flag": "🇱🇺",
+"pt": "Luxemburgo"
+},
+"Mali": {
+"code": "MLI",
+"flag": "🇲🇱",
+"pt": "Mali"
+},
+"Maroc": {
+"code": "MAR",
+"flag": "🇲🇦",
+"pt": "Marrocos"
+},
+"Mexique": {
+"code": "MEX",
+"flag": "🇲🇽",
+"pt": "México"
+},
+"Mozambique": {
+"code": "MOZ",
+"flag": "🇲🇿",
+"pt": "Moçambique"
+},
+"Nigéria": {
+"code": "NGA",
+"flag": "🇳🇬",
+"pt": "Nigéria"
+},
+"Norvège": {
+"code": "NOR",
+"flag": "🇳🇴",
+"pt": "Noruega"
+},
+"Nouvelle-Zélande": {
+"code": "NZL",
+"flag": "🇳🇿",
+"pt": "Nova Zelândia"
+},
+"Ouzbékistan": {
+"code": "UZB",
+"flag": "🇺🇿",
+"pt": "Uzbequistão"
+},
+"Paraguay": {
+"code": "PAR",
+"flag": "🇵🇾",
+"pt": "Paraguai"
+},
+"Pays de Galles": {
+"code": "WAL",
+"flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+"pt": "País de Gales"
+},
+"Pays-Bas": {
+"code": "NED",
+"flag": "🇳🇱",
+"pt": "Holanda"
+},
+"Pologne": {
+"code": "POL",
+"flag": "🇵🇱",
+"pt": "Polônia"
+},
+"Portugal": {
+"code": "POR",
+"flag": "🇵🇹",
+"pt": "Portugal"
+},
+"RDC": {
+"code": "COD",
+"flag": "🇨🇩",
+"pt": "RD Congo"
+},
+"Serbie": {
+"code": "SRB",
+"flag": "🇷🇸",
+"pt": "Sérvia"
+},
+"Slovaquie": {
+"code": "SVK",
+"flag": "🇸🇰",
+"pt": "Eslováquia"
+},
+"Slovénie": {
+"code": "SVN",
+"flag": "🇸🇮",
+"pt": "Eslovênia"
+},
+"Suisse": {
+"code": "SUI",
+"flag": "🇨🇭",
+"pt": "Suíça"
+},
+"Suède": {
+"code": "SWE",
+"flag": "🇸🇪",
+"pt": "Suécia"
+},
+"Sénégal": {
+"code": "SEN",
+"flag": "🇸🇳",
+"pt": "Senegal"
+},
+"Tchéquie": {
+"code": "CZE",
+"flag": "🇨🇿",
+"pt": "Tchéquia"
+},
+"Turquie": {
+"code": "TUR",
+"flag": "🇹🇷",
+"pt": "Turquia"
+},
+"Ukraine": {
+"code": "UKR",
+"flag": "🇺🇦",
+"pt": "Ucrânia"
+},
+"Uruguay": {
+"code": "URU",
+"flag": "🇺🇾",
+"pt": "Uruguai"
+},
+"Écosse": {
+"code": "SCO",
+"flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+"pt": "Escócia"
+},
+"Égypte": {
+"code": "EGY",
+"flag": "🇪🇬",
+"pt": "Egito"
+},
+"Équateur": {
+"code": "ECU",
+"flag": "🇪🇨",
+"pt": "Equador"
+},
+"États-Unis": {
+"code": "USA",
+"flag": "🇺🇸",
+"pt": "Estados Unidos"
+},
+"Syrie": {
+"code": "SYR",
+"flag": "🇸🇾",
+"pt": "Síria"
+},
+"Malaisie": {
+"code": "MAS",
+"flag": "🇲🇾",
+"pt": "Malásia"
+},
+"Cap-Vert": {
+"code": "CPV",
+"flag": "🇨🇻",
+"pt": "Cabo Verde"
+},
+"Venezuela": {
+"code": "VEN",
+"flag": "🇻🇪",
+"pt": "Venezuela"
+},
+"Bolivie": {
+"code": "BOL",
+"flag": "🇧🇴",
+"pt": "Bolívia"
+},
+"Mauritanie": {
+"code": "MTN",
+"flag": "🇲🇷",
+"pt": "Mauritânia"
+},
+"Pérou": {
+"code": "PER",
+"flag": "🇵🇪",
+"pt": "Peru"
+},
+"Panama": {
+"code": "PAN",
+"flag": "🇵🇦",
+"pt": "Panamá"
+}
+}

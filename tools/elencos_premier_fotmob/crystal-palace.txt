@@ -1,0 +1,29 @@
+# Crystal Palace (ENG) — FotMob, consultado em 27/11/2026
+Dean Henderson | GK | 29 | €34M | ENG
+Remi Matthews | GK | 32 | €390K | ENG
+Walter Benítez | GK | 33 | €2.4M | ARG
+Chadi Riad | CB | 23 | €20M | MAR
+Axel Disasi | CB | 28 | €18M | FRA
+Jaydee Canvot | CB, RB | 20 | €51M | FRA
+Takehiro Tomiyasu | CB, LB | 28 | €2.5M | JPN
+Honest Ahanor | CB | 18 | €53M | ITA
+Chris Richards | CB | 26 | €28M | USA
+Jefferson Lerma | CB, CM, DM | 32 | €3.7M | COL
+Ben Chilwell | LB, LWB, CB | 29 | €6.7M | ENG
+Zavier Gozo | RWB, RM, RW, AM | 19 | €8.7M | USA
+Darío Osorio | RWB, RM, AM, RW, LW | 22 | €25M | CHI
+Anan Khalaili | RWB, RM, RW, RB | 22 | €26M | ISR
+Tyrick Mitchell | LWB, LM, LB | 27 | €18M | ENG
+Daichi Kamada | DM, AM, CM | 30 | €7.6M | JPN
+Will Hughes | DM, CM | 31 | €2.4M | ENG
+Adam Wharton | DM, CM | 22 | €80M | ENG
+Quinten Timber | DM, AM, CM | 25 | €27M | NED
+Cheick Oumar Doucouré | DM | 26 | €8.3M | MLI
+Óscar Mingueza | RM, LM, RWB, LWB, LB | 27 | €19M | ESP
+Edward Nketiah | AM, ST, LW | 27 | €17M | ENG
+Yéremi Pino | AM, LW, RW | 24 | €39M | ESP
+Ismaïla Sarr | AM, RW, LW, ST | 28 | €49M | SEN
+Evann Guessand | AM, ST, RW, LW | 25 | €24M | CIV
+Dwight McNeil | RW, AM, LW | 27 | €24M | ENG
+Jean-Philippe Mateta | ST | 29 | €27M | FRA
+Jørgen Strand Larsen | ST | 26 | €47M | NOR

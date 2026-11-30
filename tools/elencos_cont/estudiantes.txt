@@ -1,0 +1,37 @@
+# Estudiantes (ARG) — FotMob, consultado em 27/11/2026
+Fabricio Iacovich | GK | 24 | €780K | ARG
+Rodrigo Borzone | GK | 22 | - | ARG
+Fernando Muslera | GK | 40 | €650K | URU
+Tiziano Van Der Tuin | GK | 20 | - | ARG
+Eric Meza | RB | 27 | €1.7M | ARG
+Matías Magdaleno | RB | 19 | - | ARG
+Eros Mancuso | RB, LB | 27 | €2M | ARG
+Máximo Desábato | CB | 21 | - | ARG
+Santiago Núñez | CB | 26 | €1.7M | ARG
+Marcos Rojo | CB | 36 | €540K | ARG
+Leandro González Pírez | CB | 34 | €350K | ARG
+Tomás Palacios | CB, LB | 23 | €10M | ARG
+Ramiro Funes Mori | CB | 35 | €320K | ARG
+Valente Pierani | CB | 20 | €670K | ARG
+Gastón Benedetti | LB | 25 | €1.8M | ARG
+Santiago Arzamendia | LB | 28 | €1.4M | PAR
+Joaquín Pereyra | LB | 21 | €600K | ARG
+José Sosa | DM, AM | 41 | €300K | ARG
+Gabriel Neves | DM, CM | 29 | €940K | URU
+Ezequiel Piovi | DM, CM | 34 | €840K | ARG
+Alexis Castro | DM, CM, AM, RW | 32 | €590K | ARG
+Baltasar Rodríguez | CM, RW, DM, AM, RM | 23 | €4.4M | ARG
+Jalil Elías | CM, DM | 30 | €1.2M | SYR
+Bautista Kociubinski | CM, DM | 25 | €340K | ARG
+Axel Atum | LM | 20 | €650K | ARG
+Joaquín Correa | AM, ST | 32 | €1.2M | ARG
+Miguel Monsalve | AM, CM | 22 | €4M | COL
+Tiago Palacios | RW, AM, ST | 25 | €2.8M | URU
+Fabricio Pérez | RW, LW, AM, RM | 20 | €5.6M | ARG
+Joaquín Tobio Burgos | LW, LM, RW | 21 | €4.1M | ARG
+Edwuin Cetré | LW, RW, LM | 28 | €2M | COL
+Brian Aguirre | LW | 23 | €3.6M | ARG
+Guido Carrillo | ST | 35 | €540K | ARG
+Adolfo Gaich | ST | 27 | €1M | ARG
+Franco Domínguez | ST | 19 | €860K | ARG
+Lucas Alario | ST | 34 | €310K | ARG

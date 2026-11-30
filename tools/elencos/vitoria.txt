@@ -1,0 +1,31 @@
+Lucas Arcanjo | GK | 28 | €2.7M
+Fintelman | GK | 25 | €520K
+Yuri | GK | 25 | €430K
+Edenilson | RB | 21 | €940K
+Nathan Mendes | RB | 24 | €1.6M
+Fabiano Souza | RB, RWB | 26 | €1.1M
+Emanuel Brítez | CB, RB | 34 | €420K
+Camutanga | CB | 33 | €320K
+Riccieli | CB | 28 | €890K
+Cacá | CB, RB | 27 | €1.4M
+Luan Cândido | CB | 25 | €2M
+Edu | CB | 26 | €1.1M
+Ramon | LB, LWB, LM | 25 | €1.8M
+Jamerson | LB, RB | 28 | €430K
+Walace | DM | 31 | €1.5M
+Rúben Ismael | DM | 27 | €920K
+Dudu | CM | 27 | -
+Gabriel Baralhas | CM, DM | 28 | €1.8M
+Zé Vitor | CM, DM, AM | 26 | -
+Caíque | CM, DM, AM, CB | 31 | €650K
+Tomás Pochettino | AM, LM, LW | 30 | €1.6M
+Emmanuel Martínez | AM, DM, CM | 32 | €950K
+Marinho | RW | 36 | €310K
+Erick | RW, RM | 28 | €2.5M
+Ignacio Laquintana | RW | 27 | €860K
+Matheuzinho | LW, AM, RM, ST, RW | 29 | €2M
+Osvaldo | LW | 39 | €330K
+Diego Tarzia | LW | 23 | €2.2M
+Alex Bruno | ST | 27 | €550K
+Fabrício | ST | 26 | €630K
+Renato Kayzer | ST, LW | 30 | €750K

@@ -1,0 +1,31 @@
+# Cerro Porteño (PAR) — FotMob, consultado em 27/11/2026
+Manuel Roffo | GK | 26 | €1.9M | ARG
+Ángel Martínez | GK | 24 | €530K | PAR
+Roberto Fernández | GK | 38 | €230K | PAR
+Fabricio Domínguez | RB, RWB, CM | 28 | €930K | URU
+Iván Ramírez | RB, RWB | 31 | €420K | PAR
+Josué Servín | RB | 20 | €370K | PAR
+Alexis Cañete | CB, RB | 23 | €600K | PAR
+Lucas Merolla | CB | 31 | €920K | ARG
+Gustavo Velázquez | CB, RB | 35 | €350K | PAR
+Lucas Quintana | CB | 21 | - | PAR
+Guillermo Benítez | LB, LWB | 32 | €270K | ARG
+Blás Riveros | LB, LWB | 28 | €650K | PAR
+Marcelo Chaparro | LB, LWB | 19 | €1.2M | PAR
+Robert Piris | DM, CM, AM | 32 | €500K | PAR
+Gastón Giménez | DM, CM | 35 | €250K | PAR
+Jorge Morel | CM, DM, AM, CB | 28 | €1M | PAR
+Agustín Almendra | CM, AM, ST | 26 | €1.7M | ARG
+Amín Cristaldo | RM | 19 | €770K | PAR
+Cristhian Paredes | AM, DM | 28 | €650K | PAR
+Ariel Gamarra | AM, CM | 23 | €960K | PAR
+Carlos Franco | AM | 18 | €1.2M | PAR
+Cesar Bobadilla | AM, CM | 19 | €890K | PAR
+Cecilio Domínguez | RW, RM, ST, LW | 32 | €370K | PAR
+Santiago Mosquera | RW | 31 | €330K | COL
+Derlis Rodríguez | LW, RW | 29 | €450K | PAR
+Ignacio Aliseda | LW, RW, LM, ST | 26 | €1M | ARG
+Mateo Klimowicz | LW, AM, LM | 26 | €1.3M | GER
+Juan Iturbe | ST, RW, LW, AM, RM | 33 | €390K | PAR
+Pablo Vegetti | ST | 38 | €510K | ARG
+Jonathan Torres | ST, LW, AM | 29 | €760K | ARG
